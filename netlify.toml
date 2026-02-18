@@ -1,0 +1,58 @@
+# TSU-WAVE Netlify Configuration
+
+[build]
+  base = "Netlify"
+  command = "npm ci && npm run build"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "18"
+  NPM_VERSION = "9"
+
+# Redirects
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/dashboard"
+  to = "/dashboard.html"
+  status = 200
+
+[[redirects]]
+  from = "/reports"
+  to = "/reports.html"
+  status = 200
+
+[[redirects]]
+  from = "/documentation"
+  to = "/documentation.html"
+  status = 200
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# Headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Functions settings
+[functions]
+  directory = "functions"
+  node_bundler = "esbuild"
+  external_node_modules = ["@supabase/supabase-js", "axios"]
+  
+  [functions."get-tsunami-data"]
+    timeout = 30
+  [functions."get-zone-details"]
+    timeout = 30
+  [functions."get-alerts"]
+    timeout = 20

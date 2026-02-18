@@ -1,0 +1,31 @@
+{
+  "zones": [
+    {
+      "id": "hilo_bay",
+      "name": "Hilo Bay",
+      "country": "USA",
+      "lat": 19.7297,
+      "lon": -155.0900,
+      "becf": 4.8,
+      "population": 45000
+    },
+    {
+      "id": "miyako",
+      "name": "Miyako",
+      "country": "Japan",
+      "lat": 39.6414,
+      "lon": 141.9569,
+      "becf": 7.3,
+      "population": 50000
+    },
+    {
+      "id": "banda_aceh",
+      "name": "Banda Aceh",
+      "country": "Indonesia",
+      "lat": 5.5483,
+      "lon": 95.3238,
+      "becf": 7.3,
+      "population": 250000
+    }
+  ]
+}

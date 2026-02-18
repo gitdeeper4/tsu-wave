@@ -1,0 +1,17 @@
+# Include documentation
+include README.md
+include LICENSE
+include CHANGELOG.md
+include AUTHORS.md
+include CONTRIBUTING.md
+
+# Include requirements
+include requirements.txt
+include requirements-dev.txt
+
+# Exclude tests and development files
+recursive-exclude tests *
+recursive-exclude docs *
+exclude .gitignore
+exclude .pre-commit-config.yaml
+exclude .env
