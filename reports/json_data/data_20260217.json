@@ -1,0 +1,665 @@
+{
+  "generated_at": "2026-02-17T16:12:09.948182",
+  "data": {
+    "hilo_bay_hawaii": {
+      "zone_info": {
+        "name": "Hilo Bay, Hawaii",
+        "becf": 4.8,
+        "risk": "high",
+        "population": 45000
+      },
+      "hourly_data": [
+        {
+          "hour": 0,
+          "chi": 0.525,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 1,
+          "chi": 0.464,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 2,
+          "chi": 0.482,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 3,
+          "chi": 0.523,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 4,
+          "chi": 0.564,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 5,
+          "chi": 0.49,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 6,
+          "chi": 0.476,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 7,
+          "chi": 0.491,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 8,
+          "chi": 0.455,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 9,
+          "chi": 0.499,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 10,
+          "chi": 0.453,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 11,
+          "chi": 0.408,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 12,
+          "chi": 0.384,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 13,
+          "chi": 0.517,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 14,
+          "chi": 0.485,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 15,
+          "chi": 0.483,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 16,
+          "chi": 0.374,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 17,
+          "chi": 0.514,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 18,
+          "chi": 0.453,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 19,
+          "chi": 0.533,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 20,
+          "chi": 0.501,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 21,
+          "chi": 0.479,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 22,
+          "chi": 0.51,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 23,
+          "chi": 0.34,
+          "status": "MODERATE"
+        }
+      ],
+      "max_chi": 0.564,
+      "avg_chi": 0.475125
+    },
+    "miyako_japan": {
+      "zone_info": {
+        "name": "Miyako, Japan",
+        "becf": 7.3,
+        "risk": "critical",
+        "population": 50000
+      },
+      "hourly_data": [
+        {
+          "hour": 0,
+          "chi": 0.69,
+          "status": "HIGH"
+        },
+        {
+          "hour": 1,
+          "chi": 0.713,
+          "status": "HIGH"
+        },
+        {
+          "hour": 2,
+          "chi": 0.745,
+          "status": "HIGH"
+        },
+        {
+          "hour": 3,
+          "chi": 0.716,
+          "status": "HIGH"
+        },
+        {
+          "hour": 4,
+          "chi": 0.683,
+          "status": "HIGH"
+        },
+        {
+          "hour": 5,
+          "chi": 0.722,
+          "status": "HIGH"
+        },
+        {
+          "hour": 6,
+          "chi": 0.706,
+          "status": "HIGH"
+        },
+        {
+          "hour": 7,
+          "chi": 0.62,
+          "status": "HIGH"
+        },
+        {
+          "hour": 8,
+          "chi": 0.727,
+          "status": "HIGH"
+        },
+        {
+          "hour": 9,
+          "chi": 0.821,
+          "status": "SEVERE"
+        },
+        {
+          "hour": 10,
+          "chi": 0.744,
+          "status": "HIGH"
+        },
+        {
+          "hour": 11,
+          "chi": 0.731,
+          "status": "HIGH"
+        },
+        {
+          "hour": 12,
+          "chi": 0.788,
+          "status": "HIGH"
+        },
+        {
+          "hour": 13,
+          "chi": 0.738,
+          "status": "HIGH"
+        },
+        {
+          "hour": 14,
+          "chi": 0.688,
+          "status": "HIGH"
+        },
+        {
+          "hour": 15,
+          "chi": 0.687,
+          "status": "HIGH"
+        },
+        {
+          "hour": 16,
+          "chi": 0.681,
+          "status": "HIGH"
+        },
+        {
+          "hour": 17,
+          "chi": 0.591,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 18,
+          "chi": 0.738,
+          "status": "HIGH"
+        },
+        {
+          "hour": 19,
+          "chi": 0.753,
+          "status": "HIGH"
+        },
+        {
+          "hour": 20,
+          "chi": 0.705,
+          "status": "HIGH"
+        },
+        {
+          "hour": 21,
+          "chi": 0.64,
+          "status": "HIGH"
+        },
+        {
+          "hour": 22,
+          "chi": 0.753,
+          "status": "HIGH"
+        },
+        {
+          "hour": 23,
+          "chi": 0.662,
+          "status": "HIGH"
+        }
+      ],
+      "max_chi": 0.821,
+      "avg_chi": 0.7100833333333334
+    },
+    "banda_aceh_indonesia": {
+      "zone_info": {
+        "name": "Banda Aceh, Indonesia",
+        "becf": 7.3,
+        "risk": "critical",
+        "population": 250000
+      },
+      "hourly_data": [
+        {
+          "hour": 0,
+          "chi": 0.821,
+          "status": "SEVERE"
+        },
+        {
+          "hour": 1,
+          "chi": 0.704,
+          "status": "HIGH"
+        },
+        {
+          "hour": 2,
+          "chi": 0.758,
+          "status": "HIGH"
+        },
+        {
+          "hour": 3,
+          "chi": 0.709,
+          "status": "HIGH"
+        },
+        {
+          "hour": 4,
+          "chi": 0.684,
+          "status": "HIGH"
+        },
+        {
+          "hour": 5,
+          "chi": 0.641,
+          "status": "HIGH"
+        },
+        {
+          "hour": 6,
+          "chi": 0.71,
+          "status": "HIGH"
+        },
+        {
+          "hour": 7,
+          "chi": 0.678,
+          "status": "HIGH"
+        },
+        {
+          "hour": 8,
+          "chi": 0.702,
+          "status": "HIGH"
+        },
+        {
+          "hour": 9,
+          "chi": 0.823,
+          "status": "SEVERE"
+        },
+        {
+          "hour": 10,
+          "chi": 0.755,
+          "status": "HIGH"
+        },
+        {
+          "hour": 11,
+          "chi": 0.743,
+          "status": "HIGH"
+        },
+        {
+          "hour": 12,
+          "chi": 0.769,
+          "status": "HIGH"
+        },
+        {
+          "hour": 13,
+          "chi": 0.663,
+          "status": "HIGH"
+        },
+        {
+          "hour": 14,
+          "chi": 0.772,
+          "status": "HIGH"
+        },
+        {
+          "hour": 15,
+          "chi": 0.721,
+          "status": "HIGH"
+        },
+        {
+          "hour": 16,
+          "chi": 0.68,
+          "status": "HIGH"
+        },
+        {
+          "hour": 17,
+          "chi": 0.796,
+          "status": "HIGH"
+        },
+        {
+          "hour": 18,
+          "chi": 0.817,
+          "status": "SEVERE"
+        },
+        {
+          "hour": 19,
+          "chi": 0.822,
+          "status": "SEVERE"
+        },
+        {
+          "hour": 20,
+          "chi": 0.683,
+          "status": "HIGH"
+        },
+        {
+          "hour": 21,
+          "chi": 0.744,
+          "status": "HIGH"
+        },
+        {
+          "hour": 22,
+          "chi": 0.645,
+          "status": "HIGH"
+        },
+        {
+          "hour": 23,
+          "chi": 0.679,
+          "status": "HIGH"
+        }
+      ],
+      "max_chi": 0.823,
+      "avg_chi": 0.7299583333333333
+    },
+    "khao_lak_thailand": {
+      "zone_info": {
+        "name": "Khao Lak, Thailand",
+        "becf": 4.1,
+        "risk": "high",
+        "population": 20000
+      },
+      "hourly_data": [
+        {
+          "hour": 0,
+          "chi": 0.429,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 1,
+          "chi": 0.393,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 2,
+          "chi": 0.395,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 3,
+          "chi": 0.456,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 4,
+          "chi": 0.331,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 5,
+          "chi": 0.395,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 6,
+          "chi": 0.385,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 7,
+          "chi": 0.386,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 8,
+          "chi": 0.363,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 9,
+          "chi": 0.362,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 10,
+          "chi": 0.428,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 11,
+          "chi": 0.408,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 12,
+          "chi": 0.311,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 13,
+          "chi": 0.383,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 14,
+          "chi": 0.261,
+          "status": "LOW"
+        },
+        {
+          "hour": 15,
+          "chi": 0.41,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 16,
+          "chi": 0.363,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 17,
+          "chi": 0.458,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 18,
+          "chi": 0.32,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 19,
+          "chi": 0.394,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 20,
+          "chi": 0.398,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 21,
+          "chi": 0.361,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 22,
+          "chi": 0.294,
+          "status": "LOW"
+        },
+        {
+          "hour": 23,
+          "chi": 0.413,
+          "status": "MODERATE"
+        }
+      ],
+      "max_chi": 0.458,
+      "avg_chi": 0.37904166666666667
+    },
+    "crescent_city_california": {
+      "zone_info": {
+        "name": "Crescent City, California",
+        "becf": 3.7,
+        "risk": "medium",
+        "population": 7000
+      },
+      "hourly_data": [
+        {
+          "hour": 0,
+          "chi": 0.31,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 1,
+          "chi": 0.353,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 2,
+          "chi": 0.446,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 3,
+          "chi": 0.273,
+          "status": "LOW"
+        },
+        {
+          "hour": 4,
+          "chi": 0.37,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 5,
+          "chi": 0.372,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 6,
+          "chi": 0.373,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 7,
+          "chi": 0.325,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 8,
+          "chi": 0.383,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 9,
+          "chi": 0.36,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 10,
+          "chi": 0.33,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 11,
+          "chi": 0.439,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 12,
+          "chi": 0.392,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 13,
+          "chi": 0.467,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 14,
+          "chi": 0.531,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 15,
+          "chi": 0.3,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 16,
+          "chi": 0.356,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 17,
+          "chi": 0.466,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 18,
+          "chi": 0.427,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 19,
+          "chi": 0.387,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 20,
+          "chi": 0.328,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 21,
+          "chi": 0.443,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 22,
+          "chi": 0.392,
+          "status": "MODERATE"
+        },
+        {
+          "hour": 23,
+          "chi": 0.359,
+          "status": "MODERATE"
+        }
+      ],
+      "max_chi": 0.531,
+      "avg_chi": 0.38258333333333333
+    }
+  }
+}
