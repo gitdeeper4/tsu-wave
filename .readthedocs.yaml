@@ -1,0 +1,47 @@
+# .readthedocs.yaml
+# Read the Docs configuration file
+# See https://docs.readthedocs.io/en/stable/config-file/v2.html for details
+
+version: 2
+
+build:
+  os: ubuntu-22.04
+  tools:
+    python: "3.10"
+  jobs:
+    pre_build:
+      - pip install numpy
+      - cd src/core && f2py -c nswe_solver.f90 -m nswe_solver && cd ../..
+
+python:
+  install:
+    - method: pip
+      path: .
+      extra_requirements:
+        - docs
+    - requirements: requirements-dev.txt
+
+sphinx:
+  configuration: docs/source/conf.py
+  fail_on_warning: false
+
+formats:
+  - pdf
+  - epub
+
+submodules:
+  include: all
+  recursive: true
+
+search:
+  ranking:
+    api/*: 5
+    parameters/*: 5
+    installation.html: 3
+  ignore:
+    - 404.html
+    - search.html
+
+mkdocs:
+  configuration: mkdocs.yml
+  fail_on_warning: false

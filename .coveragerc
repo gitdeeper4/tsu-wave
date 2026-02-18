@@ -1,0 +1,36 @@
+[run]
+source = src
+omit =
+    */tests/*
+    */test_*
+    */__pycache__/*
+    */.git/*
+    */venv/*
+    */env/*
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    if self.debug:
+    if __name__ == .__main__.:
+    raise AssertionError
+    raise NotImplementedError
+    except ImportError
+    return NotImplemented
+    @(abc\.)?abstractmethod
+
+show_missing = True
+precision = 2
+
+[html]
+directory = coverage_html
+title = TSU-WAVE Coverage Report
+
+[xml]
+output = coverage.xml
+
+[paths]
+source =
+    src/
+    */site-packages/

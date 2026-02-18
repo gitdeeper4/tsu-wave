@@ -1,0 +1,204 @@
+# TSU-WAVE GitLab CI/CD Pipeline
+
+stages:
+  - test
+  - build
+  - deploy
+  - pages
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  PYTHON_VERSION: "3.10"
+
+cache:
+  paths:
+    - .cache/pip
+    - venv/
+
+before_script:
+  - apt-get update -qq && apt-get install -y -qq gfortran liblapack-dev
+  - python -V
+  - python -m venv venv
+  - source venv/bin/activate
+  - pip install --upgrade pip
+  - pip install -r requirements-dev.txt
+  - cd src/core && f2py -c nswe_solver.f90 -m nswe_solver && cd ../..
+
+# ========== TEST STAGE ==========
+
+test:unit:
+  stage: test
+  script:
+    - source venv/bin/activate
+    - pytest tests/unit/ -v --cov=src/ --cov-report=term
+  coverage: '/TOTAL.*\s+(\d+%)/'
+  artifacts:
+    reports:
+      coverage_report:
+        coverage_format: cobertura
+        path: coverage.xml
+
+test:integration:
+  stage: test
+  script:
+    - source venv/bin/activate
+    - pytest tests/integration/ -v
+  services:
+    - postgres:14
+    - redis:7
+  variables:
+    POSTGRES_DB: tsuwave_test
+    POSTGRES_USER: postgres
+    POSTGRES_PASSWORD: postgres
+    REDIS_URL: redis://redis:6379/0
+
+test:validation:
+  stage: test
+  script:
+    - source venv/bin/activate
+    - pytest tests/validation/ -v --tb=short
+  artifacts:
+    paths:
+      - validation_report.html
+    expire_in: 1 week
+
+# ========== BUILD STAGE ==========
+
+build:package:
+  stage: build
+  script:
+    - source venv/bin/activate
+    - pip install build twine
+    - python -m build
+    - twine check dist/*
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 month
+
+build:docker:
+  stage: build
+  image: docker:latest
+  services:
+    - docker:dind
+  script:
+    - docker build -t $CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA .
+    - docker tag $CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA $CI_REGISTRY_IMAGE:latest
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+    - docker push $CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA
+    - docker push $CI_REGISTRY_IMAGE:latest
+  only:
+    - main
+    - tags
+
+# ========== DEPLOY STAGE ==========
+
+deploy:staging:
+  stage: deploy
+  script:
+    - source venv/bin/activate
+    - echo "Deploying to staging environment"
+    # Add your staging deployment commands here
+  environment:
+    name: staging
+    url: https://staging.tsu-wave.netlify.app
+  only:
+    - main
+    - develop
+
+deploy:production:
+  stage: deploy
+  script:
+    - source venv/bin/activate
+    - echo "Deploying to production environment"
+    # Add your production deployment commands here
+  environment:
+    name: production
+    url: https://tsu-wave.netlify.app
+  only:
+    - tags
+  when: manual
+
+deploy:pypi:
+  stage: deploy
+  script:
+    - source venv/bin/activate
+    - pip install twine
+    - python -m build
+    - twine upload dist/*
+  only:
+    - tags
+  when: manual
+
+# ========== PAGES STAGE ==========
+
+pages:
+  stage: pages
+  script:
+    - source venv/bin/activate
+    - pip install mkdocs mkdocs-material
+    - mkdocs build --site-dir public
+  artifacts:
+    paths:
+      - public
+  only:
+    - main
+
+# ========== CODE QUALITY ==========
+
+code_quality:
+  stage: test
+  script:
+    - source venv/bin/activate
+    - black --check src/ tests/
+    - isort --check-only src/ tests/
+    - flake8 src/ tests/
+    - mypy src/
+  allow_failure: true
+
+# ========== SECURITY ==========
+
+sast:
+  stage: test
+  script:
+    - source venv/bin/activate
+    - pip install bandit safety
+    - bandit -r src/ -f json -o bandit-report.json
+    - safety check -r requirements.txt --json > safety-report.json
+  artifacts:
+    paths:
+      - bandit-report.json
+      - safety-report.json
+    expire_in: 1 month
+  allow_failure: true
+
+# ========== BENCHMARKS ==========
+
+benchmark:
+  stage: test
+  script:
+    - source venv/bin/activate
+    - python scripts/run_benchmarks.py --output benchmark_results.json
+  artifacts:
+    paths:
+      - benchmark_results.json
+    expire_in: 1 month
+  only:
+    - main
+    - tags
+
+# ========== SCHEDULED JOBS ==========
+
+nightly:
+  stage: test
+  script:
+    - source venv/bin/activate
+    - pytest tests/ -v --runslow --tb=short
+  only:
+    - schedules
+  artifacts:
+    when: always
+    paths:
+      - test_reports/
+    reports:
+      junit: test_reports/junit.xml

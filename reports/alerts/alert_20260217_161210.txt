@@ -1,0 +1,16 @@
+============================================================
+🚨 TSU-WAVE ALERT REPORT
+============================================================
+
+⚠️ SEVERE ALERT
+   Zone: Miyako, Japan
+   CHI: 0.821
+   Population: 50,000
+   ACTION: EVACUATE IMMEDIATELY
+
+⚠️ SEVERE ALERT
+   Zone: Banda Aceh, Indonesia
+   CHI: 0.823
+   Population: 250,000
+   ACTION: EVACUATE IMMEDIATELY
+
